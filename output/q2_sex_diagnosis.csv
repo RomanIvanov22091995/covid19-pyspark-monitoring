@@ -1,0 +1,14 @@
+diagnosis,sex,studies,avg_age
+COVID-19,F,175,58.2
+COVID-19,M,409,54.7
+MERS,M,10,54.0
+Normal,F,10,59.4
+Normal,M,12,46.7
+Pneumonia,F,87,50.1
+Pneumonia,M,129,48.3
+SARS,F,11,43.6
+SARS,M,5,64.2
+Tuberculosis,F,5,30.2
+Tuberculosis,M,13,48.0
+Unknown,F,23,54.0
+Unknown,M,61,54.0

@@ -1,0 +1,26 @@
+view,diagnosis,studies,pct_within_view
+AP,COVID-19,146,71.92
+AP,Pneumonia,38,18.72
+AP,SARS,8,3.94
+AP,Normal,5,2.46
+AP,MERS,4,1.97
+AP,Tuberculosis,2,0.99
+AP Erect,Pneumonia,1,100.00
+AP Supine,COVID-19,136,58.12
+AP Supine,Unknown,72,30.77
+AP Supine,Pneumonia,21,8.97
+AP Supine,Normal,3,1.28
+AP Supine,MERS,2,0.85
+Axial,COVID-19,64,94.12
+Axial,Normal,4,5.88
+Coronal,COVID-19,16,100.00
+L,Pneumonia,51,60.71
+L,COVID-19,26,30.95
+L,Tuberculosis,7,8.33
+PA,COVID-19,196,56.98
+PA,Pneumonia,105,30.52
+PA,Unknown,12,3.49
+PA,Normal,10,2.91
+PA,Tuberculosis,9,2.62
+PA,SARS,8,2.33
+PA,MERS,4,1.16

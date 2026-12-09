@@ -1,0 +1,12 @@
+.jdk/
+.idea/
+.aiforopenide/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+output/.mplconfig/
+output/pip_install.log
+output/run_analysis.log
+.DS_Store
+*.crc
+COVID19_BigData_Project.zip

@@ -1,0 +1,8 @@
+diagnosis,studies,patients,avg_age,min_age,max_age,pct_studies
+COVID-19,584,321,55.8,20.0,94.0,61.47
+Pneumonia,216,102,49.0,18.0,90.0,22.74
+Unknown,84,27,54.0,54.0,54.0,8.84
+Normal,22,19,52.5,22.0,78.0,2.32
+Tuberculosis,18,11,43.1,20.0,78.0,1.89
+SARS,16,8,50.1,23.0,76.0,1.68
+MERS,10,4,54.0,54.0,54.0,1.05

@@ -1,0 +1,22 @@
+diagnosis,patientid,age,sex,view,year_month
+COVID-19,326b,94.0,M,AP,2020-01
+COVID-19,324b,93.0,F,AP,2020-01
+COVID-19,324b,93.0,F,AP,2020-01
+MERS,423a,54.0,M,AP,Unknown
+MERS,423b,54.0,M,PA,Unknown
+MERS,423b,54.0,M,PA,Unknown
+Normal,315,78.0,F,PA,2020-03
+Normal,325,78.0,F,AP,Unknown
+Normal,313b,75.0,M,AP,2020-01
+Pneumonia,460,90.0,M,L,Unknown
+Pneumonia,460,90.0,M,PA,Unknown
+Pneumonia,340,80.0,M,PA,2013-01
+SARS,172,76.0,M,PA,Unknown
+SARS,3,74.0,M,AP,2004-01
+SARS,3,74.0,M,AP,2004-01
+Tuberculosis,421,78.0,M,PA,Unknown
+Tuberculosis,453,70.0,M,AP,Unknown
+Tuberculosis,456,58.0,M,L,Unknown
+Unknown,221,54.0,M,AP Supine,2020-01
+Unknown,384,54.0,M,AP Supine,2020-01
+Unknown,385,54.0,M,AP Supine,2020-01
