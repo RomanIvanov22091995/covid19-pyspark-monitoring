@@ -10,3 +10,4 @@ output/run_analysis.log
 .DS_Store
 *.crc
 COVID19_BigData_Project.zip
+output/nb_execute.log
